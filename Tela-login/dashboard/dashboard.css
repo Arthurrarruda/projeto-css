@@ -1,0 +1,162 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #200d52;
+    display: flex;
+
+}
+
+#menu-lateral {
+    border-right: 1px solid rgb(104, 104, 104);
+    width: 16vw;
+    height: 100vh;
+}
+
+#logo {
+    height: 18vh;
+}
+
+#logo img {
+    width: 15vw;
+}
+
+.box-icon i {
+    color: white;
+
+}
+
+.box-icon p {
+    color: white;
+    font-size: 12px;
+}
+
+.box-icon {
+    display: flex;
+    padding-left: 2vw;
+    gap: 20px;
+    height: 9vh;
+    align-items: center;
+}
+
+hr {
+    border: 1px solid rgb(104, 104, 104);
+    width: 90%;
+
+}
+
+#box-hr {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 9vh;
+}
+
+#box-avatar img {
+    width: 3vw;
+}
+
+#cabecalho {
+    width: 84vw;
+    justify-content: flex-end;
+    display: flex;
+    height: 18vh;
+}
+
+#box-search {
+    width: 30vw;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#box-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#box-input i {
+    margin-left: -30px;
+    position: absolute;
+    margin-top: 13px;
+
+}
+
+#box-input input {
+    height: 7vh;
+    border-radius: 20px;
+    width: 20vw;
+    background-color: #270E63;
+    border: 1px solid rgb(104, 104, 104);
+    outline: none;
+}
+
+#box-input input ::placeholder {
+    color: rgb(104, 104, 104);
+    padding: 10px;
+}
+
+#box-avatar {
+    margin-right: 5vw;
+    margin-left: 4vw;
+}
+
+#box-avatar i {
+    color: white;
+    font-size: 20px;
+}
+
+#box-avatar img {
+    width: 4vw;
+}
+
+#regresso {
+    display: flex;
+    justify-content: space-around;
+    gap: 2vw;
+}
+
+.aura-lamax {
+    background-color: #2c1367;
+    width: 16vw;
+    height: 16vh;
+    border-radius: 10px;
+    display: flex;
+    justify-content: flex-start;
+    gap: 1vw;
+    align-items: center;
+    color: wheat;
+    margin-left: 1vw;
+
+}
+
+.aura-max {
+    background-color: #421b8d;
+    width: 4vw;
+    height: 8vh;
+    border-radius: 10px;
+    display: flex;
+    margin-bottom: 1.5vh;
+    justify-content: center;
+    align-items: center;
+    margin-left: 1vw;
+}
+
+.aura strong {
+    font-size: 18px;
+}
+
+.aura p {
+    font-size: 10px;
+}
+
+.aura a {
+    font-size: 12px;
+    color: wheat;
+}
